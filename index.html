@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <button id="openModal" class="open-modal-btn">Open Student Portal</button>
+    </div>
+
+    <!-- Student Portal Modal -->
+    <div id="studentModal" class="modal">
+        <div class="modal-content">
+            <!-- Student Selection Screen -->
+            <div id="studentSelection" class="screen active">
+                <div class="modal-header">
+                    <h2>Student Portal</h2>
+                    <button id="closeBtnSelection" class="close-btn">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="student-info">
+                    <div class="student-label">Student Name</div>
+                    <div class="student-name">ARTHUR SIMPSON</div>
+                    <button id="viewBtn" class="view-btn">View Report</button>
+                </div>
+            </div>
+
+            <!-- Progress Report Screen -->
+            <div id="progressReport" class="screen">
+                <div class="modal-header">
+                    <h2>Student Portal</h2>
+                    <button id="closeBtn" class="close-btn">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="student-details">
+                    <div class="student-info-row">
+                        <span class="label">Student</span>
+                        <span class="student-name">ARTHUR SIMPSON</span>
+                    </div>
+                    <div class="grade-level">
+                        <span class="label">Grade Level</span>
+                        <span class="grade-number">6</span>
+                    </div>
+                </div>
+
+                <div class="progress-section">
+                    <h3>Progress Report</h3>
+                    <div class="subjects-container">
+                        <!-- Art -->
+                        <div class="subject-item">
+                            <div class="subject-header" data-subject="art">
+                                <div class="subject-info">
+                                    <span class="subject-name">Art</span>
+                                    <span class="grade">A</span>
+                                    <span class="performance excellent">Excellent</span>
+                                </div>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </div>
+                            <div class="subject-notes">
+                                <p>Arthur shows exceptional creativity and artistic vision. His use of color and composition demonstrates advanced understanding of artistic principles. He consistently exceeds expectations and shows great potential in visual arts.</p>
+                            </div>
+                        </div>
+
+                        <!-- Social Studies -->
+                        <div class="subject-item">
+                            <div class="subject-header" data-subject="social-studies">
+                                <div class="subject-info">
+                                    <span class="subject-name">Social Studies</span>
+                                    <span class="grade">C</span>
+                                    <span class="performance satisfactory">Satisfactory</span>
+                                </div>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </div>
+                            <div class="subject-notes">
+                                <p>Arthur demonstrates basic understanding of historical concepts and current events. He participates in class discussions but could benefit from more detailed analysis of primary sources and deeper engagement with complex topics.</p>
+                            </div>
+                        </div>
+
+                        <!-- Language Arts -->
+                        <div class="subject-item">
+                            <div class="subject-header" data-subject="language-arts">
+                                <div class="subject-info">
+                                    <span class="subject-name">Language Arts</span>
+                                    <span class="grade">B</span>
+                                    <span class="performance satisfactory">Satisfactory</span>
+                                </div>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </div>
+                            <div class="subject-notes">
+                                <p>Arthur shows good reading comprehension and writing skills. His essays demonstrate clear thinking and organization. He could improve in grammar and vocabulary usage to reach the next level.</p>
+                            </div>
+                        </div>
+
+                        <!-- Physical Education -->
+                        <div class="subject-item">
+                            <div class="subject-header" data-subject="pe">
+                                <div class="subject-info">
+                                    <span class="subject-name">Physical Education</span>
+                                    <span class="grade">B</span>
+                                    <span class="performance good">Good</span>
+                                </div>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </div>
+                            <div class="subject-notes">
+                                <p>Arthur shows good physical fitness and sportsmanship. He participates actively in team sports and demonstrates leadership qualities. His coordination and endurance have improved throughout the semester.</p>
+                            </div>
+                        </div>
+
+                        <!-- Science -->
+                        <div class="subject-item">
+                            <div class="subject-header" data-subject="science">
+                                <div class="subject-info">
+                                    <span class="subject-name">Science</span>
+                                    <span class="grade">D</span>
+                                    <span class="performance needs-improvement">Needs Improvement</span>
+                                </div>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </div>
+                            <div class="subject-notes">
+                                <p>Arthur struggles with scientific concepts and lab procedures. He needs additional support in understanding experimental methods and data analysis. Extra tutoring and hands-on practice would be beneficial.</p>
+                            </div>
+                        </div>
+
+                        <!-- Math -->
+                        <div class="subject-item">
+                            <div class="subject-header" data-subject="math">
+                                <div class="subject-info">
+                                    <span class="subject-name">Math</span>
+                                    <span class="grade">F</span>
+                                    <span class="performance unsatisfactory">Unsatisfactory</span>
+                                </div>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </div>
+                            <div class="subject-notes">
+                                <p>Arthur is struggling significantly with mathematical concepts and problem-solving. He needs intensive support and remediation. Consider additional tutoring, modified assignments, and regular progress monitoring.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

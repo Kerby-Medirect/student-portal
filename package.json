@@ -1,0 +1,39 @@
+{
+  "name": "student-portal",
+  "version": "1.0.0",
+  "description": "A modern, responsive student portal modal that displays student information and progress reports with an interactive accordion interface.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "dev": "npx live-server --port=3000"
+  },
+  "keywords": [
+    "student-portal",
+    "modal",
+    "accordion",
+    "responsive",
+    "education",
+    "progress-report",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kerby-Medirect/student-portal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kerby-Medirect/student-portal/issues"
+  },
+  "homepage": "https://github.com/Kerby-Medirect/student-portal#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
